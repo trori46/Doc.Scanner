@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="How Doc.Scanner for iPhone and iPad handles your documents and personal data.">
+<meta name="referrer" content="no-referrer">
+<title>Doc.Scanner Privacy Policy</title>
+<style>
+:root {
+  --accent: #FF9500;
+  --bg: #F2F2F7;
+  --card: #FFFFFF;
+  --text: #1D1D1F;
+  --muted: #5E5E63;
+  --link: #9A4D00;
+  --border: #D8D8DE;
+  --callout: #FFF4E5;
+  --on-accent: #000000;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #000000;
+    --card: #1C1C1E;
+    --text: #F5F5F7;
+    --muted: #AEAEB2;
+    --link: #FF9F0A;
+    --border: #38383A;
+    --callout: #2C2118;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #000000;
+  --card: #1C1C1E;
+  --text: #F5F5F7;
+  --muted: #AEAEB2;
+  --link: #FF9F0A;
+  --border: #38383A;
+  --callout: #2C2118;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-wrap: break-word;
+}
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 16px 48px; }
+header.top {
+  border-top: 6px solid var(--accent);
+  padding: 32px 0 8px;
+}
+a.badge { text-decoration: none; }
+.badge {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+h1 { font-size: clamp(1.75rem, 5vw, 2.4rem); line-height: 1.2; margin: 12px 0 8px; }
+h2 {
+  font-size: 1.35rem; line-height: 1.3;
+  margin: 0 0 12px; padding-left: 12px;
+  border-left: 4px solid var(--accent);
+}
+h3 { font-size: 1.08rem; margin: 22px 0 6px; }
+p, ul { margin: 0 0 12px; }
+ul { padding-left: 1.3rem; }
+li { margin: 4px 0; }
+ul ul { margin: 6px 0 0; }
+li::marker { color: var(--accent); }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+.meta { color: var(--muted); margin: 0; }
+.meta strong { color: var(--text); }
+.placeholder { background: var(--callout); border: 1px dashed var(--accent); padding: 0 4px; border-radius: 4px; }
+section.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  margin: 16px 0;
+}
+.callout p:last-child { margin-bottom: 0; }
+.callout {
+  background: var(--callout);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 12px 0;
+}
+nav.toc ol { margin: 0; padding-left: 1.4rem; columns: 2 14rem; column-gap: 2rem; }
+nav.toc li { break-inside: avoid; }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 8px 0 12px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.94rem; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+th { font-weight: 600; }
+caption { text-align: left; color: var(--muted); font-size: 0.9rem; padding-bottom: 4px; }
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  section.card { padding: 16px; border-radius: 12px; }
+  /* Stack tables so the page never scrolls sideways on phones */
+  table, thead, tbody, tr, th, td { display: block; width: 100%; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  tr { border-bottom: 1px solid var(--border); padding: 8px 0; }
+  td { border: 0; padding: 2px 0; }
+  td::before { content: attr(data-label); display: block; font-weight: 600; color: var(--muted); font-size: 0.82rem; }
+}
+footer { color: var(--muted); font-size: 0.9rem; margin-top: 24px; }
+@media print {
+  body { background: #fff; color: #000; }
+  section.card { border: 0; padding: 0; }
+  nav.toc { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <a class="badge" href="./">Doc.Scanner</a>
+  <h1>Privacy Policy</h1>
+  <p class="meta"><strong>Effective date:</strong> December 21, 2026</p>
+  <p class="meta"><strong>Applies to:</strong> Doc.Scanner for iPhone and iPad, version 1.5.0 and version 1.6 or later</p>
+</header>
+
+<main>
+<div class="callout intro"><p><strong>Two app versions.</strong> Version <strong>1.5.0</strong> is the version currently available in the App Store. Version <strong>1.6</strong> is an upcoming update. It adds a consent message and an analytics switch, and it changes how the app uses Google services. Until you install version 1.6, the descriptions for version 1.5.0 apply to you. Section 3 summarizes the differences. Where a section does not mention a version, it applies to both.</p></div>
+<section class="card" id="summary" aria-labelledby="h-summary">
+<h2 id="h-summary">1. Summary</h2>
+<ul><li><strong>Your documents belong to you.</strong> The app scans, stores and processes documents on your device. Text recognition (OCR) also runs on your device. We do not operate any server that receives your documents.</li><li><strong>Your documents leave your device only in two ways.</strong> They sync through <strong>your own iCloud account</strong> if iCloud is available. They are also sent wherever <strong>you choose to export or share them</strong>.</li><li><strong>Document content is never given to advertising or analytics services.</strong> Google's advertising, consent and analytics services never receive your images, PDFs, recognized text, or document and folder names.</li><li><strong>The app uses Google services</strong> for analytics (Google Analytics for Firebase) and ads (Google Mobile Ads / AdMob). Version 1.6 also uses Google's consent tool (User Messaging Platform) and Firebase Remote Config. These services collect technical and usage data, including identifiers generated for the app. This data is <strong>pseudonymous, not anonymous</strong>.</li><li><strong>Your choices.</strong> In version 1.6 you can turn analytics off in Settings. In the EEA, the UK and Switzerland, you can also review your consent choices under <strong>Settings → Privacy Settings</strong>. In both versions, the one-time <strong>Remove Ads</strong> purchase stops all ads.</li></ul>
+</section>
+<nav class="card toc" aria-label="Contents">
+  <ol>
+    <li><a href="#summary">Summary</a></li>
+    <li><a href="#who-we-are">Who we are</a></li>
+    <li><a href="#what-differs-between-version-1-5-0-and-version-1-6">What differs between version 1.5.0 and version 1.6</a></li>
+    <li><a href="#your-documents-and-files">Your documents and files</a></li>
+    <li><a href="#data-processed-by-third-party-services">Data processed by third-party services</a></li>
+    <li><a href="#purchases-storekit">Purchases (StoreKit)</a></li>
+    <li><a href="#your-choices-and-how-to-withdraw-consent">Your choices and how to withdraw consent</a></li>
+    <li><a href="#support-e-mail-ratings-and-diagnostics">Support e-mail, ratings and diagnostics</a></li>
+    <li><a href="#how-long-data-is-kept">How long data is kept</a></li>
+    <li><a href="#legal-bases-eea-uk-switzerland">Legal bases (EEA, UK, Switzerland)</a></li>
+    <li><a href="#sharing-and-international-transfers">Sharing and international transfers</a></li>
+    <li><a href="#your-rights">Your rights</a></li>
+    <li><a href="#third-party-privacy-policies">Third-party privacy policies</a></li>
+    <li><a href="#children">Children</a></li>
+    <li><a href="#security">Security</a></li>
+    <li><a href="#changes-to-this-policy">Changes to this policy</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ol>
+</nav>
+<section class="card" id="who-we-are" aria-labelledby="h-who-we-are">
+<h2 id="h-who-we-are">2. Who we are</h2>
+<p>Doc.Scanner is developed and published by <strong>Viktoriia Serhiieva</strong>, an individual entrepreneur registered in Ukraine ("we", "us"). We are responsible for the processing of personal data described in this policy. Under the EU and UK General Data Protection Regulation (GDPR), we are the "controller".</p>
+<p><strong>Address:</strong> Pancha 18b, Lviv, Ukraine<br>
+<strong>E-mail:</strong> <a href="mailto:vrohozhyna@gmail.com">vrohozhyna@gmail.com</a></p>
+<p>You can also use <strong>Settings → Contact us</strong> in the app.</p>
+</section>
+<section class="card" id="what-differs-between-version-1-5-0-and-version-1-6" aria-labelledby="h-what-differs-between-version-1-5-0-and-version-1-6">
+<h2 id="h-what-differs-between-version-1-5-0-and-version-1-6">3. What differs between version 1.5.0 and version 1.6</h2>
+<div class="table-scroll"><table>
+<thead><tr>
+<th scope="col">Topic</th>
+<th scope="col">Version 1.5.0 (current App Store version)</th>
+<th scope="col">Version 1.6 (upcoming update)</th>
+</tr></thead><tbody>
+<tr><td data-label="Topic">Consent message (EEA, UK, Switzerland)</td><td data-label="Version 1.5.0 (current App Store version)">Not shown</td><td data-label="Version 1.6 (upcoming update)">Shown before ads and analytics start; can be changed later in <strong>Settings → Privacy Settings</strong></td></tr>
+<tr><td data-label="Topic">Analytics events</td><td data-label="Version 1.5.0 (current App Store version)">Only events that Firebase records automatically (for example first open, sessions and screens viewed)</td><td data-label="Version 1.6 (upcoming update)">Automatic events plus a fixed list of app events, such as "scan completed" (see 5.1)</td></tr>
+<tr><td data-label="Topic">When analytics is active</td><td data-label="Version 1.5.0 (current App Store version)">Always</td><td data-label="Version 1.6 (upcoming update)">Only with your consent in the EEA, the UK and Switzerland; elsewhere on by default</td></tr>
+<tr><td data-label="Topic">Turning analytics off in the app</td><td data-label="Version 1.5.0 (current App Store version)">Not available</td><td data-label="Version 1.6 (upcoming update)"><strong>Settings → Share Usage Analytics</strong></td></tr>
+<tr><td data-label="Topic">Advertising identifier (IDFA) support in the analytics software</td><td data-label="Version 1.5.0 (current App Store version)">Included; the app never asks for tracking permission, so the identifier is all zeros</td><td data-label="Version 1.6 (upcoming update)">Not included</td></tr>
+<tr><td data-label="Topic">Identifier for vendor (IDFV) in analytics</td><td data-label="Version 1.5.0 (current App Store version)">May be collected (Firebase default setting)</td><td data-label="Version 1.6 (upcoming update)">Not collected</td></tr>
+<tr><td data-label="Topic">When Google's Firebase software starts</td><td data-label="Version 1.5.0 (current App Store version)">At every launch, for all users</td><td data-label="Version 1.6 (upcoming update)">Only when needed: for analytics you allow, or for a Remote Config request (see 5.2)</td></tr>
+<tr><td data-label="Topic">Google consent tool (UMP)</td><td data-label="Version 1.5.0 (current App Store version)">Not used</td><td data-label="Version 1.6 (upcoming update)">Checks at each launch whether a consent message is required</td></tr>
+<tr><td data-label="Topic">Firebase Remote Config</td><td data-label="Version 1.5.0 (current App Store version)">Not used</td><td data-label="Version 1.6 (upcoming update)">Only for users who may be shown ads (see 5.5)</td></tr>
+<tr><td data-label="Topic">Remove Ads owners</td><td data-label="Version 1.5.0 (current App Store version)">No ads; the Google Mobile Ads software is not started</td><td data-label="Version 1.6 (upcoming update)">No ads; the Google Mobile Ads software is not started</td></tr>
+<tr><td data-label="Topic">Contact us e-mail</td><td data-label="Version 1.5.0 (current App Store version)">Opens an empty e-mail to us</td><td data-label="Version 1.6 (upcoming update)">Prefilled with the app version, iOS version and device model</td></tr>
+<tr><td data-label="Topic">Rate us</td><td data-label="Version 1.5.0 (current App Store version)">Shows Apple's rating prompt</td><td data-label="Version 1.6 (upcoming update)">Opens the app's App Store page</td></tr>
+</tbody></table></div>
+</section>
+<section class="card" id="your-documents-and-files" aria-labelledby="h-your-documents-and-files">
+<h2 id="h-your-documents-and-files">4. Your documents and files</h2>
+<h3 id="scanning-camera-and-photos">4.1 Scanning, camera and photos</h3>
+<ul><li><strong>Camera.</strong> The app uses Apple's document camera (VisionKit) to scan pages. It accesses the camera only with your permission. Images are processed on your device.</li><li><strong>Importing photos.</strong> When you import from your photo library, iOS's photo picker gives the app <strong>only the photos you select</strong>.</li><li><strong>Saving to Photos.</strong> If you save an image to your photo library, the app asks only for permission to <strong>add</strong> photos.</li></ul>
+<p>You can change these permissions at any time in the iOS <strong>Settings</strong> app.</p>
+<h3 id="local-storage">4.2 Local storage</h3>
+<p>Your scans, imported images and documents are stored in the app's storage on your device. Depending on your iOS settings, they may be included in your device backup (iCloud Backup or a computer backup). They remain until you delete them in the app or delete the app.</p>
+<h3 id="icloud">4.3 iCloud</h3>
+<p>If you are signed in to iCloud and iCloud Drive is available, the app stores your documents in its iCloud storage under <strong>your Apple Account</strong>. This lets them sync across your devices.</p>
+<ul><li><strong>Apple</strong> provides this storage. It follows your iCloud settings and Apple's privacy policy. <strong>We cannot access your iCloud data.</strong></li><li>Deleting a document in the app while iCloud is in use deletes it on all your devices.</li><li>If you sign out of iCloud or turn off iCloud Drive, your iCloud documents are hidden from the app, not deleted. New scans are then saved on your device.</li><li><strong>Deleting the app does not delete your documents from iCloud.</strong> They stay in your iCloud account and appear again if you reinstall the app. You can delete them in your iCloud storage settings. They are kept in the app's own iCloud storage and are not shown in the Files app.</li></ul>
+<h3 id="text-recognition-ocr">4.4 Text recognition (OCR)</h3>
+<p>Text recognition uses Apple's Vision framework and <strong>runs entirely on your device</strong>. Recognized text is <strong>not sent to us or to any third party</strong>. The app shows the recognized text but does not save it. The text leaves the app only when you choose: you tap <strong>Copy</strong> (it goes to the system clipboard), or you share the document as <strong>TXT</strong> (see 4.5). In version 1.6, analytics records only whether recognition succeeded, found no text or failed. It never records the text itself.</p>
+<h3 id="exporting-and-sharing">4.5 Exporting and sharing</h3>
+<p>When you export or share a document as a PDF, an image or a TXT file (recognized text) through the iOS share sheet, it goes <strong>only where you choose</strong>: Mail, Messages, Files, another app or another person. This happens <strong>only when you take that action</strong>. From then on, the privacy policy of the service or recipient you chose applies.</p>
+<h3 id="what-advertising-and-analytics-services-never-receive">4.6 What advertising and analytics services never receive</h3>
+<p>In both versions, ad requests and analytics contain no document content. <strong>Google's advertising, consent and analytics services never receive</strong>:</p>
+<ul><li>your scanned images, photos or PDF content;</li><li>text recognized by OCR;</li><li>document or folder names, or file paths.</li></ul>
+<p>In version 1.6 this is also enforced in the app's structure. The advertising and analytics code cannot access document storage, and only a fixed, reviewed list of analytics events can be sent.</p>
+</section>
+<section class="card" id="data-processed-by-third-party-services" aria-labelledby="h-data-processed-by-third-party-services">
+<h2 id="h-data-processed-by-third-party-services">5. Data processed by third-party services</h2>
+<p>The app has no user accounts, and we do not ask for your name. It includes software development kits (SDKs) from <strong>Google</strong> only:</p>
+<ul><li><strong>Version 1.5.0:</strong> Firebase (Analytics, Installations) and the Google Mobile Ads SDK. The Google Mobile Ads SDK includes Google's consent library, but version 1.5.0 does not use it to show a consent message.</li><li><strong>Version 1.6:</strong> Firebase (Analytics, Installations, Remote Config), the Google Mobile Ads SDK and the Google User Messaging Platform SDK.</li></ul>
+<p>Neither version uses crash-reporting services such as Crashlytics. Neither version asks for App Tracking Transparency permission.</p>
+<h3 id="google-analytics-for-firebase">5.1 Google Analytics for Firebase</h3>
+<p><strong>Purpose:</strong> to understand how the app is used and to improve it.</p>
+<p><strong>Both versions</strong> collect:</p>
+<ul><li>events that Firebase records automatically: first app open, sessions, engagement time, app and iOS updates;</li><li>device and app information: device model, iOS version, app version, language;</li><li>an approximate location (country/region) that Google derives from your IP address;</li><li>an <strong>app instance ID</strong>. This is a random identifier for this installation of the app. Analytics data is therefore <strong>pseudonymous</strong>: it does not include your name, but it is linked to this identifier.</li></ul>
+<p><strong>Version 1.5.0</strong> also uses the default settings of Google Analytics for Firebase:</p>
+<ul><li>screens viewed are recorded automatically;</li><li>the identifier for vendor (IDFV) may be collected;</li><li>the included analytics software supports the advertising identifier (IDFA), but the identifier is all zeros because the app never asks for tracking permission;</li><li>analytics is always active, and there is no in-app setting to turn it off.</li></ul>
+<p><strong>Version 1.6</strong> collects only what is listed under "Both versions", plus a fixed list of app events. Examples: a scan or export was completed, the result of text recognition (success / no text / failed), steps of the purchase flow, ad opportunity outcomes, and which screen was viewed. Events contain only categories and rounded counts (for example, a page-count range). They contain no document content or names. Version 1.6 does <strong>not</strong> collect the advertising identifier (IDFA) or the identifier for vendor (IDFV). Advertising-related consent signals in Firebase (ad storage, ad user data, ad personalization) are always set to "denied".</p>
+<p><strong>When analytics is active in version 1.6:</strong></p>
+<ul><li>In the <strong>European Economic Area, the United Kingdom and Switzerland</strong>, analytics runs <strong>only if you consent</strong> in the consent message to the purposes "Store and/or access information on a device" and "Measure content performance". If you do not consent, analytics stays <strong>off</strong>.</li><li><strong>Elsewhere</strong>, analytics is on by default. You can turn it off at any time (see 7.2).</li><li>Nothing is collected at the very first launch until your consent status is known.</li></ul>
+<p>Google processes analytics data for us as a service provider (data processor) under Google's terms for Firebase.</p>
+<h3 id="when-firebase-starts-and-the-firebase-installation-id">5.2 When Firebase starts and the Firebase installation ID</h3>
+<p>When Google's Firebase software starts, it creates a <strong>Firebase installation ID</strong> and registers it with Google. This is a random identifier for this installation of the app. While Firebase runs, its analytics software also connects to Google servers, even when analytics collection is off. These connections contain no document content. Like any internet connection, they reveal your IP address to Google.</p>
+<ul><li><strong>Version 1.5.0:</strong> Firebase starts at every app launch, for all users, including Remove Ads owners.</li><li><strong>Version 1.6:</strong> Firebase starts only when it is needed, at most once per app launch, and never before your consent status is known:<ul><li>when analytics is allowed: you have not turned it off, and, in the EEA, the UK and Switzerland, you have consented (see 5.1); or</li><li>right before a Remote Config request, which is made only for users who may be shown ads (see 5.5). In this case analytics stays off if you turned it off or did not consent.</li></ul></li></ul>
+<p>In version 1.6, if you own Remove Ads and analytics is off, Firebase does not start, and no Firebase installation ID is created.</p>
+<h3 id="google-mobile-ads-admob">5.3 Google Mobile Ads (AdMob)</h3>
+<p><strong>Purpose:</strong> to show ads that keep the app free. Both versions show banner ads and full-screen ads.</p>
+<p><strong>What Google may collect:</strong> your IP address and the approximate location derived from it; device identifiers, including the identifier for vendor (IDFV); ad interactions, such as views and taps; performance and diagnostic data from the SDK, including SDK crash logs.</p>
+<p>The app <strong>never asks for App Tracking Transparency permission</strong>, so the advertising identifier (IDFA) the SDK can read is all zeros. However, Google's disclosures for this SDK state that the device identifiers it collects may be used for advertising, including purposes that Apple defines as "tracking". <strong>We therefore do not claim that ads involve no tracking.</strong></p>
+<ul><li><strong>Version 1.5.0</strong> does not ask for consent and does not pass a consent choice to Google.</li><li><strong>Version 1.6</strong> asks for consent where required (see 5.4). Depending on your choices, Google shows <strong>personalized</strong> or <strong>non-personalized / limited</strong> ads. In version 1.6, full-screen ads appear only after you finish an action, such as a scan or an export, never during one.</li></ul>
+<p>Google and its advertising partners process this data under their own privacy policies (see section 13).</p>
+<p><strong>Remove Ads:</strong> in both versions, Remove Ads owners see no ads, and the Google Mobile Ads SDK is not started.</p>
+<h3 id="google-user-messaging-platform-ump-consent-version-1-6">5.4 Google User Messaging Platform (UMP): consent (version 1.6)</h3>
+<p>At each launch, version 1.6 asks Google's consent service whether a consent message is required for your region. This includes launches by Remove Ads owners. To do this, UMP processes your approximate location, interaction data and performance data.</p>
+<p>Users in the EEA, the UK and Switzerland see Google's consent message before ads and analytics start. In the message you can consent, refuse, or choose individual purposes ("Manage options"). Your choices are saved <strong>on your device</strong> in the standard IAB TCF format (a consent string), which the Google Mobile Ads SDK reads.</p>
+<p>The app does not show a separate privacy message for US states.</p>
+<h3 id="firebase-remote-config-version-1-6">5.5 Firebase Remote Config (version 1.6)</h3>
+<p><strong>Purpose:</strong> to adjust advertising limits without an app update, for example how often full-screen ads can appear. These settings can <strong>only reduce</strong> ad exposure below limits built into the app.</p>
+<p><strong>When:</strong> only for users who may be shown ads. The request is sent only after the app has checked your purchases and updated your consent status, and only if ads may be requested. It is sent <strong>at most once per app launch</strong> and never for Remove Ads owners. The settings received are stored on your device and take effect at the next launch.</p>
+<p><strong>Data sent to Google:</strong> the Firebase installation ID, country, language, time zone, iOS version and app identifier.</p>
+<h3 id="identifiers-at-a-glance">5.6 Identifiers at a glance</h3>
+<div class="table-scroll"><table>
+<thead><tr>
+<th scope="col">Identifier</th>
+<th scope="col">What it is</th>
+<th scope="col">Used by</th>
+<th scope="col">Can you limit it?</th>
+</tr></thead><tbody>
+<tr><td data-label="Identifier">App instance ID</td><td data-label="What it is">Random ID for this app installation</td><td data-label="Used by">Firebase Analytics</td><td data-label="Can you limit it?">1.6: turn off <strong>Share Usage Analytics</strong>; both versions: deleting the app removes it from your device</td></tr>
+<tr><td data-label="Identifier">Firebase installation ID</td><td data-label="What it is">Random ID for this app installation</td><td data-label="Used by">Firebase (see 5.2), Remote Config (1.6)</td><td data-label="Can you limit it?">1.6: not created for Remove Ads owners with analytics off; both versions: deleting the app removes it from your device</td></tr>
+<tr><td data-label="Identifier">Identifier for vendor (IDFV)</td><td data-label="What it is">ID shared by apps from the same developer on your device</td><td data-label="Used by">Google Mobile Ads; Firebase Analytics in 1.5.0 only</td><td data-label="Can you limit it?">Reset when all of our apps are removed from your device; not used for ads if you own Remove Ads</td></tr>
+<tr><td data-label="Identifier">Advertising identifier (IDFA)</td><td data-label="What it is">Apple's advertising ID</td><td data-label="Used by">Not available: the app never asks for tracking permission, so it is all zeros</td><td data-label="Can you limit it?">—</td></tr>
+<tr><td data-label="Identifier">Consent string (TCF)</td><td data-label="What it is">Your consent choices (EEA, UK, Switzerland)</td><td data-label="Used by">UMP, Google Mobile Ads (1.6)</td><td data-label="Can you limit it?">Change them in <strong>Settings → Privacy Settings</strong> (1.6)</td></tr>
+</tbody></table></div>
+</section>
+<section class="card" id="purchases-storekit" aria-labelledby="h-purchases-storekit">
+<h2 id="h-purchases-storekit">6. Purchases (StoreKit)</h2>
+<p>The app offers a one-time <strong>Remove Ads</strong> in-app purchase, and you can restore it in the app. <strong>Apple</strong> handles purchases and payments through the App Store under your Apple Account. We <strong>never receive your payment details</strong>. The app stores only whether you own Remove Ads, on your device. Apple provides us with sales reports for the app.</p>
+<p>In version 1.6, analytics may record <strong>steps</strong> of the purchase flow (for example, "purchase started" or "purchase completed"). It does <strong>not</strong> record transaction IDs, prices or receipts. Version 1.5.0 does not record purchase steps.</p>
+</section>
+<section class="card" id="your-choices-and-how-to-withdraw-consent" aria-labelledby="h-your-choices-and-how-to-withdraw-consent">
+<h2 id="h-your-choices-and-how-to-withdraw-consent">7. Your choices and how to withdraw consent</h2>
+<h3 id="consent-message-and-privacy-settings-version-1-6">7.1 Consent message and Privacy Settings (version 1.6)</h3>
+<p>In the EEA, the UK and Switzerland, version 1.6 shows the consent message before ads or analytics start. You can <strong>change or withdraw your consent at any time</strong> in <strong>Settings → Privacy Settings</strong>. Withdrawing consent applies from that moment on. It does not affect processing that took place earlier.</p>
+<p>If you refuse personalized ads, you may still see non-personalized or limited ads. Only the Remove Ads purchase stops all ads.</p>
+<h3 id="turning-off-analytics-version-1-6">7.2 Turning off analytics (version 1.6)</h3>
+<p>Open the app's <strong>Settings</strong> and turn off <strong>Share Usage Analytics</strong>:</p>
+<ul><li>collection stops <strong>immediately</strong>;</li><li>your choice is <strong>remembered</strong> across launches and updates;</li><li>a later change in your consent choices <strong>never turns analytics back on</strong>. Only you can, by switching it on again.</li></ul>
+<p>Turning off analytics does not delete data already collected. That data is deleted automatically after the retention period (see section 9).</p>
+<h3 id="version-1-5-0">7.3 Version 1.5.0</h3>
+<p>Version 1.5.0 has no consent message and no analytics switch. To use these controls, install version 1.6 when it is available. Until then, Remove Ads stops all ads, and you can contact us with any request about your data (see section 12).</p>
+<h3 id="other-controls-both-versions">7.4 Other controls (both versions)</h3>
+<ul><li><strong>Remove Ads:</strong> stops all ads. In version 1.6, Remote Config is then no longer contacted either.</li><li><strong>iOS permissions:</strong> camera and Photos access in the iOS <strong>Settings</strong> app.</li><li><strong>iCloud:</strong> in iOS Settings, under your Apple Account.</li><li><strong>Delete documents</strong> in the app, or <strong>delete the app</strong> to remove its local data from your device. Documents in iCloud stay until you delete them in the app or in your iCloud storage settings.</li></ul>
+</section>
+<section class="card" id="support-e-mail-ratings-and-diagnostics" aria-labelledby="h-support-e-mail-ratings-and-diagnostics">
+<h2 id="h-support-e-mail-ratings-and-diagnostics">8. Support e-mail, ratings and diagnostics</h2>
+<ul><li><strong>Contact us</strong> opens an e-mail to us. In version 1.5.0 the e-mail is empty. In version 1.6 it is prefilled with the app version, iOS version and device model. You can see and edit everything before sending. If you send it, we receive your e-mail address, your message and any details it contains. We use them only to answer you. We keep support correspondence only as long as necessary for that purpose.</li><li><strong>Rate us</strong> shows Apple's rating prompt (1.5.0) or opens the app's App Store page (1.6). Both are operated by Apple.</li><li><strong>Crash reports and App Analytics from Apple.</strong> If you have chosen in iOS Settings → Privacy &amp; Security → Analytics &amp; Improvements to share data with app developers, Apple may provide us with crash reports and aggregated usage statistics. You control this in iOS Settings.</li><li><strong>Logs.</strong> The app's diagnostic messages stay on your device. In version 1.6 they never contain document names or file paths.</li></ul>
+</section>
+<section class="card" id="how-long-data-is-kept" aria-labelledby="h-how-long-data-is-kept">
+<h2 id="h-how-long-data-is-kept">9. How long data is kept</h2>
+<div class="table-scroll"><table>
+<thead><tr>
+<th scope="col">Data</th>
+<th scope="col">Retention</th>
+</tr></thead><tbody>
+<tr><td data-label="Data">Documents on your device</td><td data-label="Retention">Until you delete them or delete the app</td></tr>
+<tr><td data-label="Data">Documents in iCloud</td><td data-label="Retention">In your iCloud account until you delete them (deleting the app does not delete them)</td></tr>
+<tr><td data-label="Data">Recognized text (OCR)</td><td data-label="Retention">Not saved by the app (leaves it only when you tap Copy or share as TXT)</td></tr>
+<tr><td data-label="Data">Google Analytics for Firebase event-level data</td><td data-label="Retention"><strong>2 months</strong>, then deleted automatically. Aggregated reports that do not identify individual users may be kept longer.</td></tr>
+<tr><td data-label="Data">Firebase installation ID, Remote Config data</td><td data-label="Retention">As described in Google's Firebase privacy information</td></tr>
+<tr><td data-label="Data">Advertising and consent data processed by Google</td><td data-label="Retention">According to Google's policies</td></tr>
+<tr><td data-label="Data">Consent choices, analytics setting, Remove Ads status, stored Remote Config settings</td><td data-label="Retention">On your device until you change them or delete the app</td></tr>
+<tr><td data-label="Data">Purchase records</td><td data-label="Retention">Kept by Apple under Apple's policies</td></tr>
+<tr><td data-label="Data">Support correspondence</td><td data-label="Retention">Only as long as necessary to handle your request</td></tr>
+</tbody></table></div>
+</section>
+<section class="card" id="legal-bases-eea-uk-switzerland" aria-labelledby="h-legal-bases-eea-uk-switzerland">
+<h2 id="h-legal-bases-eea-uk-switzerland">10. Legal bases (EEA, UK, Switzerland)</h2>
+<p>For <strong>version 1.6</strong>:</p>
+<ul><li><strong>Consent</strong> (GDPR Art. 6(1)(a)) covers analytics, and storing or accessing information on your device for advertising and ad personalization. You can withdraw it at any time (7.1). Where the consent message lists purposes based on Google's or its partners' <strong>legitimate interests</strong>, you can object to them in the same message.</li><li><strong>Performance of a contract</strong> (Art. 6(1)(b)) covers providing the app's features you use, such as iCloud sync, export and processing your Remove Ads purchase.</li><li><strong>Legitimate interests</strong> (Art. 6(1)(f)) cover operating the app reliably and securely, the technical Firebase functions described in 5.2 and 5.5, and answering your support requests.</li></ul>
+<p><strong>Version 1.5.0</strong> does not ask for consent for analytics or advertising. If you are in the EEA, the UK or Switzerland, you can make your choices in version 1.6. Until then, you can object to processing or exercise your other rights by contacting us (section 12). Remove Ads stops all advertising.</p>
+</section>
+<section class="card" id="sharing-and-international-transfers" aria-labelledby="h-sharing-and-international-transfers">
+<h2 id="h-sharing-and-international-transfers">11. Sharing and international transfers</h2>
+<p>We do not sell your personal data for money, and we do not share it with data brokers. Personal data is processed by:</p>
+<ul><li><strong>Google</strong> (Firebase, Google Mobile Ads and, in version 1.6, UMP), and, for advertising, Google's advertising partners;</li><li><strong>Apple</strong> (iCloud, App Store purchases, crash reports you choose to share);</li><li>recipients <strong>you</strong> choose when you share or export a document;</li><li>authorities, where we are legally required to disclose information.</li></ul>
+<p>Google and Apple may process data in the United States and other countries outside your own. They describe the safeguards they use for such transfers in their privacy policies.</p>
+</section>
+<section class="card" id="your-rights" aria-labelledby="h-your-rights">
+<h2 id="h-your-rights">12. Your rights</h2>
+<h3 id="eea-uk-and-switzerland-gdpr">12.1 EEA, UK and Switzerland (GDPR)</h3>
+<p>You have the right to:</p>
+<ul><li><strong>access</strong> your personal data and receive a copy;</li><li><strong>rectify</strong> inaccurate data;</li><li>have your data <strong>erased</strong>;</li><li><strong>restrict</strong> processing;</li><li><strong>data portability</strong>;</li><li><strong>object</strong> to processing based on legitimate interests;</li><li><strong>withdraw consent</strong> at any time.</li></ul>
+<p>You also have the right to <strong>lodge a complaint</strong> with a data protection authority, in particular in the country where you live or work.</p>
+<h3 id="united-states-state-privacy-laws">12.2 United States (state privacy laws)</h3>
+<p>Depending on your state of residence, you may have the right to:</p>
+<ul><li><strong>know and access</strong> the personal information processed about you;</li><li><strong>correct</strong> it;</li><li><strong>delete</strong> it;</li><li>receive a <strong>portable copy</strong> of it;</li><li><strong>opt out</strong> of the "sale" or "sharing" of personal information, <strong>targeted advertising</strong> and certain profiling.</li></ul>
+<p>We do not sell personal information for money. However, the data that Google Mobile Ads processes to show ads may count as a "sale", "sharing" or "targeted advertising" under some state laws. The app does not show a separate US state privacy message. Buying <strong>Remove Ads</strong> stops all ad requests and all data processing for advertising. In version 1.6 you can also turn off analytics. If you have questions about opting out, contact us.</p>
+<p>We do not knowingly sell or share the personal information of consumers under 16. We will not discriminate against you for exercising your rights. You may use an authorized agent. If we decline your request, you can <strong>appeal</strong> by replying to our answer.</p>
+<h3 id="other-countries">12.3 Other countries</h3>
+<p>Depending on where you live, the law of your country may give you similar rights, for example to access or delete your personal data. Contact us to exercise them.</p>
+<h3 id="how-to-exercise-your-rights">12.4 How to exercise your rights</h3>
+<p>E-mail <strong><a href="mailto:vrohozhyna@gmail.com">vrohozhyna@gmail.com</a></strong>. We handle every request about personal data sent to this address and respond within the time limits required by applicable law.</p>
+<div class="callout"><p><strong>Please note:</strong> the app has no accounts, and we do not know your name. We hold no copy of your documents, and the analytics and advertising data are pseudonymous. For these reasons we may be unable to find data that relates to you without information that links it to your installation. Usually the most effective controls are the ones in the app and on your device:</p></div>
+<ul><li>turn off analytics or change your consent (version 1.6);</li><li>buy Remove Ads;</li><li>delete the app to remove its data from your device.</li></ul>
+<p>For data held by Google or Apple, you can also use the tools those companies provide (see section 13).</p>
+</section>
+<section class="card" id="third-party-privacy-policies" aria-labelledby="h-third-party-privacy-policies">
+<h2 id="h-third-party-privacy-policies">13. Third-party privacy policies</h2>
+<ul><li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li><li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li><li><a href="https://policies.google.com/technologies/ads">How Google uses information in advertising</a></li><li><a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a></li><li><a href="https://support.google.com/admob/answer/6128543">AdMob — Google's partner policies and data use</a></li><li><a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy (including iCloud and App Store)</a></li></ul>
+</section>
+<section class="card" id="children" aria-labelledby="h-children">
+<h2 id="h-children">14. Children</h2>
+<p>Doc.Scanner is a general-purpose document scanner. It is <strong>not directed to children under 13</strong>, or under the minimum age for consent to data processing in your country. We do not knowingly collect personal data from children. If you believe a child has sent us personal data, for example by support e-mail, contact us and we will delete it.</p>
+</section>
+<section class="card" id="security" aria-labelledby="h-security">
+<h2 id="h-security">15. Security</h2>
+<p>We do not run servers that store your documents or personal data. On your device and in iCloud, your documents are protected by the security of iOS and your Apple Account. We recommend a device passcode and two-factor authentication for your Apple Account. No method of storage or transmission is completely secure, and we cannot guarantee absolute security.</p>
+</section>
+<section class="card" id="changes-to-this-policy" aria-labelledby="h-changes-to-this-policy">
+<h2 id="h-changes-to-this-policy">16. Changes to this policy</h2>
+<p>We may update this policy, for example when app features or the services we use change. The current version is always published at this address, with its effective date at the top. We will inform you of significant changes, for example in the app or in the App Store release notes.</p>
+</section>
+<section class="card" id="contact" aria-labelledby="h-contact">
+<h2 id="h-contact">17. Contact</h2>
+<p>Viktoriia Serhiieva, individual entrepreneur (Ukraine)<br>
+Pancha 18b, Lviv, Ukraine<br>
+E-mail: <strong><a href="mailto:vrohozhyna@gmail.com">vrohozhyna@gmail.com</a></strong></p>
+</section>
+</main>
+
+<footer>
+  <a href="./">Doc.Scanner</a>
+  <span>This page uses no cookies, scripts, analytics or external resources.</span>
+</footer>
+
+</div>
+</body>
+</html>
